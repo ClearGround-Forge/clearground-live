@@ -4,14 +4,22 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ClearGround dashboard</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500&display=swap" rel="stylesheet">
-  <script type="module" crossorigin src="/clearground-live/assets/dashboard-CUfioiXc.js"></script>
-  <link rel="modulepreload" crossorigin href="/clearground-live/assets/drawSheets-jM8toUFU.js">
-  <link rel="stylesheet" crossorigin href="/clearground-live/assets/drawSheets-HYq0zTA5.css">
+  <meta name="theme-color" content="#000000">
+  <link rel="preconnect" href="https://api.daerul.tech" crossorigin />
+  <script>
+    // Before the first paint, so a saved light theme never flashes dark. src/appearance.js takes over from here.
+    try { document.documentElement.dataset.theme = localStorage.getItem("cg:theme") === "light" ? "light" : "dark"; } catch {}
+  </script>
+  <script type="module" crossorigin src="/clearground-live/assets/dashboard-CXTNzCcz.js"></script>
+  <link rel="modulepreload" crossorigin href="/clearground-live/assets/react-BKDiNU0_.js">
+  <link rel="modulepreload" crossorigin href="/clearground-live/assets/appearance-BH05PI7k.js">
+  <link rel="modulepreload" crossorigin href="/clearground-live/assets/ThemeToggle-BunXgDLD.js">
+  <link rel="modulepreload" crossorigin href="/clearground-live/assets/land-B7RuRj_q.js">
+  <link rel="modulepreload" crossorigin href="/clearground-live/assets/api-Cm5HPxNG.js">
+  <link rel="modulepreload" crossorigin href="/clearground-live/assets/drawSheets-ChocEcgv.js">
+  <link rel="stylesheet" crossorigin href="/clearground-live/assets/ThemeToggle-ChEJiV0L.css">
 </head>
-<body class="min-h-dvh bg-bg font-sans text-[14px] leading-[1.4] text-[#eee] antialiased [&_:focus-visible]:outline-offset-2">
-  <div id="root"></div>
+<body class="min-h-dvh bg-bg font-sans text-[14px] leading-[1.4] text-body antialiased [&_:focus-visible]:outline-offset-2">
+  <div id="root"></div>
 </body>
 </html>

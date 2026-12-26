@@ -1,0 +1,1 @@
+var e=`/clearground-live/`,t=`${e}contact.html`,n=`${e}docs.html`,r=`${e}dashboard.html`,i=[[`#detects`,`What it detects`],[`#how`,`How it works`],[`#watch`,`Every pass`]];function a(r){return[...i.map(([t,n])=>[r===`/clearground-live/`?t:`${e}${t}`,n]),[n,`Docs`],[t,`Contact`]]}export{i as a,e as i,r as n,a as o,n as r,t};
